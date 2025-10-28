@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture Collection - Arte Casa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1551299335-75ba05d5a223?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80">
+    <link rel="stylesheet" href="furniture.css"> <!-- SINGLE Stylesheet -->
+</head>
+<body class="page-is-loading">
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Arte Casa</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html">Client Projects</a></li>
+                    <li><a href="solutions.html">Interior Solutions</a></li>
+                    <li><a href="furniture.html" class="active">Furniture</a></li>
+                    <li><a href="quality.html">Quality Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Furniture Hero Section - Slideshow -->
+    <section id="furniture-hero" class="hero-section-shared">
+        <div class="hero-image-slider furniture-hero-slider">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Elegant Arte Casa Furniture Showroom" class="hero-bg-image active">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Modern Bespoke Furniture Collection" class="hero-bg-image">
+            <!-- Removed the third one for now to stick to "2 images" request, but you can add more if desired -->
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-main-title furniture-page-title">Our Exquisite Furniture</h1>
+            <p class="hero-subtitle-animated furniture-page-subtitle">
+                Crafted with passion, designed for life. Discover pieces that tell a story.
+            </p>
+            <a href="contact.html?subject=Custom Furniture Inquiry" class="btn hero-button-animated">Contact for Custom Orders</a>
+        </div>
+    </section>
+
+    <!-- Furniture Product Grid Section -->
+    <section id="furniture-collection" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Explore Our Collections</h2>
+            <p class="section-subtitle">Each piece is a testament to our commitment to quality, design, and enduring style.</p>
+
+            <div class="furniture-grid">
+                <!-- Product Item 1 -->
+                <div class="furniture-item">
+                    <div class="furniture-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75" alt="Velvet Green Sofa" class="scroll-parallax-image" data-parallax-strength="0.06">
+                         <a href="contact.html?subject=Inquiry about 'The Emerald Dream Sofa'" class="view-details-overlay-btn">Inquire Now</a>
+                    </div>
+                    <div class="furniture-details">
+                        <h3 class="furniture-name">The Emerald Dream Sofa</h3>
+                        <p class="furniture-description">Luxurious green velvet sofa with deep button tufting and elegant gold accents. Perfect for a statement living room piece.</p>
+                        <p class="furniture-price">$2,850.00</p>
+                    </div>
+                </div>
+
+                <!-- Product Item 2 -->
+                <div class="furniture-item">
+                     <div class="furniture-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1503602642458-232111445657?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75" alt="Minimalist Wooden Stool" class="scroll-parallax-image" data-parallax-strength="0.08">
+                        <a href="contact.html?subject=Inquiry about 'Artisan Wooden Stool'" class="view-details-overlay-btn">Inquire Now</a>
+                    </div>
+                    <div class="furniture-details">
+                        <h3 class="furniture-name">Artisan Wooden Stool</h3>
+                        <p class="furniture-description">Handcrafted minimalist stool from sustainable oak. Versatile design for any modern or rustic interior.</p>
+                        <p class="furniture-price">$220.00</p>
+                    </div>
+                </div>
+
+                <!-- Product Item 3 -->
+                <div class="furniture-item">
+                    <div class="furniture-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75" alt="Marble Top Coffee Table" class="scroll-parallax-image" data-parallax-strength="0.05">
+                        <a href="contact.html?subject=Inquiry about 'Athena Marble Coffee Table'" class="view-details-overlay-btn">Inquire Now</a>
+                    </div>
+                    <div class="furniture-details">
+                        <h3 class="furniture-name">Athena Marble Coffee Table</h3>
+                        <p class="furniture-description">Sophisticated coffee table featuring a polished Carrara marble top and a sleek matte black metal frame.</p>
+                        <p class="furniture-price">$780.00</p>
+                    </div>
+                </div>
+
+                <!-- Product Item 4 -->
+                <div class="furniture-item">
+                     <div class="furniture-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75" alt="Bohemian Rattan Chair" class="scroll-parallax-image" data-parallax-strength="0.07">
+                        <a href="contact.html?subject=Inquiry about 'Boho Breeze Rattan Chair'" class="view-details-overlay-btn">Inquire Now</a>
+                    </div>
+                    <div class="furniture-details">
+                        <h3 class="furniture-name">Boho Breeze Rattan Chair</h3>
+                        <p class="furniture-description">An intricately woven rattan accent chair that brings a touch of bohemian elegance and natural texture to any space.</p>
+                        <p class="furniture-price">$350.00</p>
+                    </div>
+                </div>
+                
+                <!-- Product Item 5 -->
+                <div class="furniture-item">
+                    <div class="furniture-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75" alt="Leather Wingback Armchair" class="scroll-parallax-image" data-parallax-strength="0.06">
+                         <a href="contact.html?subject=Inquiry about 'The Statesman Armchair'" class="view-details-overlay-btn">Inquire Now</a>
+                    </div>
+                    <div class="furniture-details">
+                        <h3 class="furniture-name">The Statesman Armchair</h3>
+                        <p class="furniture-description">A classic wingback armchair upholstered in rich, top-grain leather, offering timeless comfort and style for a study or library.</p>
+                        <p class="furniture-price">$1,200.00</p>
+                    </div>
+                </div>
+                
+                <!-- Product Item 6 -->
+                <div class="furniture-item">
+                    <div class="furniture-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519947486511-46149fa0a254?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75" alt="Glass and Chrome Dining Table" class="scroll-parallax-image" data-parallax-strength="0.08">
+                         <a href="contact.html?subject=Inquiry about 'Eclipse Dining Table'" class="view-details-overlay-btn">Inquire Now</a>
+                    </div>
+                    <div class="furniture-details">
+                        <h3 class="furniture-name">Eclipse Dining Table</h3>
+                        <p class="furniture-description">Modern dining table with a tempered glass top and a striking chrome-finished sculptural base. Seats up to six comfortably.</p>
+                        <p class="furniture-price">$950.00</p>
+                    </div>
+                </div>
+                
+                <!-- Product Item 7 -->
+                <div class="furniture-item">
+                    <div class="furniture-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75" alt="Modern Bed Frame" class="scroll-parallax-image" data-parallax-strength="0.05">
+                         <a href="contact.html?subject=Inquiry about 'Horizon Platform Bed'" class="view-details-overlay-btn">Inquire Now</a>
+                    </div>
+                    <div class="furniture-details">
+                        <h3 class="furniture-name">Horizon Platform Bed</h3>
+                        <p class="furniture-description">Sleek platform bed frame with clean lines and premium walnut veneer. Low-profile design with integrated nightstands.</p>
+                        <p class="furniture-price">$1,750.00</p>
+                    </div>
+                </div>
+                
+                <!-- Product Item 8 -->
+                <div class="furniture-item">
+                    <div class="furniture-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75" alt="Mid-Century Credenza" class="scroll-parallax-image" data-parallax-strength="0.06">
+                         <a href="contact.html?subject=Inquiry about 'Retro Revival Credenza'" class="view-details-overlay-btn">Inquire Now</a>
+                    </div>
+                    <div class="furniture-details">
+                        <h3 class="furniture-name">Retro Revival Credenza</h3>
+                        <p class="furniture-description">Mid-century modern inspired credenza with teak wood and brass accents. Features ample storage with sliding doors.</p>
+                        <p class="furniture-price">$890.00</p>
+                    </div>
+                </div>
+                
+                <!-- Product Item 9 -->
+                <div class="furniture-item">
+                    <div class="furniture-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75" alt="Luxury Sectional Sofa" class="scroll-parallax-image" data-parallax-strength="0.07">
+                         <a href="contact.html?subject=Inquiry about 'Grandeur Modular Sectional'" class="view-details-overlay-btn">Inquire Now</a>
+                    </div>
+                    <div class="furniture-details">
+                        <h3 class="furniture-name">Grandeur Modular Sectional</h3>
+                        <p class="furniture-description">Customizable L-shaped sectional with premium fabric and memory foam cushions. Available in multiple configurations.</p>
+                        <p class="furniture-price">$3,500.00</p>
+                    </div>
+                </div>
+                
+                <!-- Product Item 10 -->
+                <div class="furniture-item">
+                    <div class="furniture-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75" alt="Industrial Bookshelf" class="scroll-parallax-image" data-parallax-strength="0.08">
+                         <a href="contact.html?subject=Inquiry about 'Urban Loft Bookshelf'" class="view-details-overlay-btn">Inquire Now</a>
+                    </div>
+                    <div class="furniture-details">
+                        <h3 class="furniture-name">Urban Loft Bookshelf</h3>
+                        <p class="furniture-description">Industrial-style bookshelf with blackened steel frame and reclaimed wood shelves. Adjustable shelf heights.</p>
+                        <p class="furniture-price">$650.00</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Arte Casa</h3>
+                    <p>Designing dreams, crafting realities. Your journey to a beautiful home starts here.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="projects.html">Client Projects</a></li>
+                        <li><a href="solutions.html">Interior Solutions</a></li>
+                        <li><a href="furniture.html">Furniture</a></li>
+                        <li><a href="quality.html">Quality Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Design Avenue, Elegance City, EC 45678</p>
+                    <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+                    <p><i class="fas fa-envelope"></i> info@artecasa.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 Arte Casa. All Rights Reserved. Designed with Passion.</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // --- Hero Image Slideshow Targetting ---
+        const currentHeroSlider = document.querySelector('.hero-section-shared .hero-image-slider'); // General selector
+        
+        if (currentHeroSlider) {
+            const heroImages = currentHeroSlider.querySelectorAll('.hero-bg-image');
+            let currentHeroImageIndex = 0;
+            let intervalTime = 4000; // Default for index page
+
+            if (document.getElementById('furniture-hero')) {
+                intervalTime = 3000; // Furniture page specific time
+            } else if (document.getElementById('about-hero')) {
+                intervalTime = 3000; // About page specific time
+            }
+
+            if (heroImages.length > 1) {
+                setInterval(() => {
+                    if (document.visibilityState === 'visible') { 
+                        heroImages[currentHeroImageIndex].classList.remove('active');
+                        currentHeroImageIndex = (currentHeroImageIndex + 1) % heroImages.length;
+                        heroImages[currentHeroImageIndex].classList.add('active');
+                    }
+                }, intervalTime); 
+            }
+        }
+
+        // --- Parallax on Scroll ---
+        const parallaxImages = document.querySelectorAll('.scroll-parallax-image');
+        const windowHeight = window.innerHeight;
+        let rafId = null; 
+
+        function updateParallax() {
+            parallaxImages.forEach(img => {
+                const rect = img.getBoundingClientRect();
+                if (rect.top < windowHeight * 1.2 && rect.bottom > -windowHeight * 0.2) {
+                    const scrollOffset = (rect.top + rect.height / 2) - (windowHeight / 2);
+                    const strength = parseFloat(img.dataset.parallaxStrength) || 0.05;
+                    const translateY = -scrollOffset * strength;
+                    img.style.setProperty('--parallax-y', `${translateY.toFixed(2)}px`);
+                }
+            });
+            rafId = null; 
+        }
+
+        function handleImageParallaxScroll() {
+            if (!rafId) {
+                rafId = requestAnimationFrame(updateParallax);
+            }
+        }
+        
+        if (parallaxImages.length > 0) {
+            handleImageParallaxScroll();
+            window.addEventListener('scroll', handleImageParallaxScroll, { passive: true });
+        }
+
+        // --- Sticky Header ---
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 50) { 
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        }, { passive: true });
+
+        // --- Mobile Navigation ---
+        const navToggle = document.querySelector('.nav-toggle');
+        const nav = document.querySelector('header nav');
+        if (navToggle && nav) {
+            navToggle.addEventListener('click', () => {
+                nav.classList.toggle('nav-visible');
+                navToggle.classList.toggle('open');
+            });
+        }
+
+        // --- Remove page-is-loading class ---
+        setTimeout(() => {
+            document.body.classList.remove('page-is-loading');
+        }, 100);
+    });
+</script>
+</body>
+</html>

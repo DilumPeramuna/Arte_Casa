@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Arte Casa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1534536281715-e28d76689b4d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80">
+    <link rel="stylesheet" href="style.css">    <!-- Your MAIN global stylesheet -->
+    <link rel="stylesheet" href="contact.css">  <!-- Stylesheet specific to THIS page -->
+</head>
+<body class="page-is-loading">
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Arte Casa</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html">Client Projects</a></li>
+                    <li><a href="solutions.html">Interior Solutions</a></li>
+                    <li><a href="furniture.html">Furniture</a></li>
+                    <li><a href="quality.html">Quality Policy</a></li>
+                    <li><a href="contact.html" class="active">Contact Us</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Contact Page Hero Section - Slideshow -->
+    <section id="contact-hero" class="hero-section-shared">
+        <div class="hero-image-slider contact-hero-slider">
+            <img src="https://images.unsplash.com/photo-1534536281715-e28d76689b4d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Modern Office with a Phone" class="hero-bg-image active">
+            <img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Person Writing at a Desk" class="hero-bg-image">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-main-title contact-page-title">Get In Touch</h1>
+            <p class="hero-subtitle-animated contact-page-subtitle">
+                We're here to bring your vision to life. Reach out to us with your inquiries.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Details & Form Section -->
+    <section id="contact-form-section" class="py-5">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Contact Info Column -->
+                <div class="contact-info-col animate-on-scroll" data-animation-delay="0.1s">
+                    <h2 class="section-title align-left">Contact Information</h2>
+                    <p class="contact-intro-text">We welcome your questions, project ideas, and collaboration proposals. Feel free to reach out through any of the channels below, or use the form to send us a direct message.</p>
+                    
+                    <div class="contact-detail-item">
+                        <i class="fas fa-map-marker-alt contact-icon"></i>
+                        <div>
+                            <h4>Our Studio</h4>
+                            <p>123 Design Avenue, Elegance City, EC 45678</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <i class="fas fa-phone contact-icon"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p><a href="tel:+12345678900">+1 (234) 567-8900</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <i class="fas fa-envelope contact-icon"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p><a href="mailto:info@artecasa.com">info@artecasa.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <i class="fab fa-whatsapp contact-icon whatsapp-icon"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/12345678900?text=Hello%20Arte%20Casa,%20I'd%20like%20to%20inquire%20about..." target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a></p>
+                            <!-- Replace 12345678900 with your actual WhatsApp number including country code -->
+                        </div>
+                    </div>
+                    <div class="office-hours">
+                        <h4>Office Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                        <p>Saturday: 10:00 AM - 4:00 PM</p>
+                        <p>Sunday: By Appointment Only</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form Column -->
+                <div class="contact-form-col animate-on-scroll" data-animation-delay="0.3s">
+                    <h2 class="section-title align-left">Send Us a Message</h2>
+                    <form id="main-contact-form" action="your-server-side-script.php" method="POST"> 
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Your Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number (Optional)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject / Requirement</label>
+                            <input type="text" id="subject" name="subject" placeholder="e.g., Living Room Design, Custom Sofa Inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell us more about your project or question..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-form-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Optional: Map Section -->
+    <section id="map-section">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.521260322827!2d106.81956131476963!3d-6.194741395518935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f42e67462e91%3A0x39a0d0a8450a7c02!2sNational%20Monument%20(Monas)!5e0!3m2!1sen!2sid!4v1604848171691!5m2!1sen!2sid" 
+            width="100%" 
+            height="450" 
+            frameborder="0" 
+            style="border:0;" 
+            allowfullscreen="" 
+            aria-hidden="false" 
+            tabindex="0">
+        </iframe>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Arte Casa</h3>
+                    <p>Designing dreams, crafting realities. Your journey to a beautiful home starts here.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="projects.html">Client Projects</a></li>
+                        <li><a href="solutions.html">Interior Solutions</a></li>
+                        <li><a href="furniture.html">Furniture</a></li>
+                        <li><a href="quality.html">Quality Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Design Avenue, Elegance City, EC 45678</p>
+                    <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+                    <p><i class="fas fa-envelope"></i> info@artecasa.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 Arte Casa. All Rights Reserved. Designed with Passion.</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // --- Hero Image Slideshow Initializations ---
+        function initHeroSlider(sliderSelector, intervalTime) {
+            const heroSlider = document.querySelector(sliderSelector);
+            if (heroSlider) {
+                const heroImages = heroSlider.querySelectorAll('.hero-bg-image');
+                let currentHeroImageIndex = 0;
+                if (heroImages.length > 1) {
+                    setInterval(() => {
+                        if (document.visibilityState === 'visible') {
+                            heroImages[currentHeroImageIndex].classList.remove('active');
+                            currentHeroImageIndex = (currentHeroImageIndex + 1) % heroImages.length;
+                            heroImages[currentHeroImageIndex].classList.add('active');
+                        }
+                    }, intervalTime);
+                }
+            }
+        }
+        initHeroSlider('#contact-hero .contact-hero-slider', 3000); // Contact Page
+        initHeroSlider('#quality-hero .quality-hero-slider', 3000); // Quality Page
+        initHeroSlider('#about-hero .about-hero-slider', 3000);    // About Page
+        initHeroSlider('#furniture-hero .furniture-hero-slider', 3000); // Furniture Page
+        initHeroSlider('#hero .hero-image-slider:not(.about-hero-slider):not(.furniture-hero-slider):not(.quality-hero-slider):not(.contact-hero-slider)', 4000); // Index Page (more specific selector)
+
+
+        // --- Scroll-triggered Animations ---
+        const animatedScrollItems = document.querySelectorAll('.animate-on-scroll');
+        const itemObserverOptions = { root: null, rootMargin: '0px', threshold: 0.15 };
+        const itemAnimationObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const el = entry.target;
+                    const delay = el.dataset.animationDelay || '0s';
+                    el.style.transitionDelay = delay;
+                    el.classList.add('visible');
+                    observer.unobserve(el);
+                }
+            });
+        }, itemObserverOptions);
+        animatedScrollItems.forEach(el => { itemAnimationObserver.observe(el); });
+
+        // --- Sticky Header ---
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 50) { header.classList.add('scrolled'); }
+            else { header.classList.remove('scrolled'); }
+        }, { passive: true });
+
+        // --- Mobile Navigation ---
+        const navToggle = document.querySelector('.nav-toggle');
+        const nav = document.querySelector('header nav');
+        if (navToggle && nav) {
+            navToggle.addEventListener('click', () => {
+                nav.classList.toggle('nav-visible');
+                navToggle.classList.toggle('open');
+            });
+        }
+
+        // --- Remove page-is-loading class ---
+        setTimeout(() => { document.body.classList.remove('page-is-loading'); }, 100);
+    });
+</script>
+</body>
+</html>

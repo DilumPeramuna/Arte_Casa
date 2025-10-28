@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interior Solutions - Arte Casa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80">
+    <link rel="stylesheet" href="solutions.css"> 
+</head>
+<body class="page-is-loading">
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Arte Casa</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html">Client Projects</a></li>
+                    <li><a href="solutions.html" class="active">Interior Solutions</a></li>
+                    <li><a href="furniture.html">Furniture</a></li>
+                    <li><a href="quality.html">Quality Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Solutions Hero Section -->
+    <section id="solutions-hero" class="hero-section-shared">
+        <div class="hero-image-slider solutions-hero-slider">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Diverse Interior Design Solutions" class="hero-bg-image active">
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Modern and Luxury Interior Styles" class="hero-bg-image">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Elegant Living Space" class="hero-bg-image">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Contemporary Design Elements" class="hero-bg-image">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-main-title solutions-page-title">Our Interior Solutions</h1>
+            <p class="hero-subtitle-animated solutions-page-subtitle">
+                Tailored designs that reflect your vision and elevate your space.
+            </p>
+            <a href="#filter-section" class="btn hero-button-animated">Explore Designs</a>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section id="filter-section" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Find Your Inspiration</h2>
+            <div class="filter-controls">
+                <div class="filter-group">
+                    <label for="style-filter">Filter by Style:</label>
+                    <select id="style-filter" name="style-filter">
+                        <option value="all">All Styles</option>
+                        <option value="modern">Modern</option>
+                        <option value="minimalist">Minimalist</option>
+                        <option value="luxury">Luxury</option>
+                        <option value="contemporary">Contemporary</option>
+                        <option value="bohemian">Bohemian</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="theme-filter">Filter by Theme:</label>
+                    <select id="theme-filter" name="theme-filter">
+                        <option value="all">All Themes</option>
+                        <option value="beige-white">Beige & White</option>
+                        <option value="gold-black">Gold & Black</option>
+                        <option value="cream-blue">Cream & Blue</option>
+                        <option value="monochrome">Monochrome</option>
+                        <option value="earthy-tones">Earthy Tones</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interior Solutions Grid -->
+    <section id="solutions-grid-section" class="py-5 bg-off-white">
+        <div class="container">
+            <div class="solutions-grid">
+                <!-- Solution Item 1 -->
+                <div class="solution-item" data-style="modern" data-theme="beige-white">
+                    <div class="solution-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1505873242700-f289a29e1e0f?ixlib=rb-1.2.1&auto=format&fit=crop&w=700&q=75" alt="Modern Beige Living Room" class="solution-image scroll-parallax-image" data-parallax-strength="0.05">
+                    </div>
+                    <div class="solution-item-content">
+                        <h3 class="solution-title">Modern Serenity</h3>
+                        <p class="solution-tags">Style: Modern | Theme: Beige & White</p>
+                        <a href="contact.html?subject=Inquiry: Modern Serenity" class="btn btn-small">Request Information</a>
+                    </div>
+                </div>
+
+                <!-- Solution Item 2 -->
+                <div class="solution-item" data-style="luxury" data-theme="gold-black">
+                    <div class="solution-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?ixlib=rb-1.2.1&auto=format&fit=crop&w=700&q=75" alt="Luxury Gold and Black Interior" class="solution-image scroll-parallax-image" data-parallax-strength="0.06">
+                    </div>
+                    <div class="solution-item-content">
+                        <h3 class="solution-title">Opulent Noir</h3>
+                        <p class="solution-tags">Style: Luxury | Theme: Gold & Black</p>
+                        <a href="contact.html?subject=Inquiry: Opulent Noir" class="btn btn-small">Request Information</a>
+                    </div>
+                </div>
+
+                <!-- Solution Item 3 -->
+                <div class="solution-item" data-style="minimalist" data-theme="monochrome">
+                     <div class="solution-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-1.2.1&auto=format&fit=crop&w=700&q=75" alt="Minimalist Monochrome Space" class="solution-image scroll-parallax-image" data-parallax-strength="0.07">
+                    </div>
+                    <div class="solution-item-content">
+                        <h3 class="solution-title">Pure Simplicity</h3>
+                        <p class="solution-tags">Style: Minimalist | Theme: Monochrome</p>
+                        <a href="contact.html?subject=Inquiry: Pure Simplicity" class="btn btn-small">Request Information</a>
+                    </div>
+                </div>
+
+                <!-- Solution Item 4 -->
+                <div class="solution-item" data-style="contemporary" data-theme="cream-blue">
+                    <div class="solution-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?ixlib=rb-1.2.1&auto=format&fit=crop&w=700&q=75" alt="Contemporary Cream and Blue Room" class="solution-image scroll-parallax-image" data-parallax-strength="0.05">
+                    </div>
+                    <div class="solution-item-content">
+                        <h3 class="solution-title">Coastal Contemporary</h3>
+                        <p class="solution-tags">Style: Contemporary | Theme: Cream & Blue</p>
+                        <a href="contact.html?subject=Inquiry: Coastal Contemporary" class="btn btn-small">Request Information</a>
+                    </div>
+                </div>
+
+                <!-- Solution Item 5 -->
+                <div class="solution-item" data-style="luxury" data-theme="beige-white">
+                    <div class="solution-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=700&q=75" alt="Luxury Beige and White Bedroom" class="solution-image scroll-parallax-image" data-parallax-strength="0.06">
+                    </div>
+                    <div class="solution-item-content">
+                        <h3 class="solution-title">Elegant Ivory Suite</h3>
+                        <p class="solution-tags">Style: Luxury | Theme: Beige & White</p>
+                        <a href="contact.html?subject=Inquiry: Elegant Ivory Suite" class="btn btn-small">Request Information</a>
+                    </div>
+                </div>
+
+                <!-- Solution Item 6 -->
+                <div class="solution-item" data-style="bohemian" data-theme="earthy-tones">
+                    <div class="solution-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1505873242700-f289a29e1e0f?ixlib=rb-1.2.1&auto=format&fit=crop&w=700&q=75" alt="Bohemian Earthy Living Room" class="solution-image scroll-parallax-image" data-parallax-strength="0.07">
+                    </div>
+                    <div class="solution-item-content">
+                        <h3 class="solution-title">Earthy Bohemian Haven</h3>
+                        <p class="solution-tags">Style: Bohemian | Theme: Earthy Tones</p>
+                        <a href="contact.html?subject=Inquiry: Earthy Bohemian Haven" class="btn btn-small">Request Information</a>
+                    </div>
+                </div>
+
+                <!-- Solution Item 7 -->
+                <div class="solution-item" data-style="modern" data-theme="gold-black">
+                    <div class="solution-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=700&q=75" alt="Modern Dark Interior with Gold" class="solution-image scroll-parallax-image" data-parallax-strength="0.05">
+                    </div>
+                    <div class="solution-item-content">
+                        <h3 class="solution-title">Modern Gilded Edge</h3>
+                        <p class="solution-tags">Style: Modern | Theme: Gold & Black</p>
+                        <a href="contact.html?subject=Inquiry: Modern Gilded Edge" class="btn btn-small">Request Information</a>
+                    </div>
+                </div>
+
+                <!-- Solution Item 8 -->
+                <div class="solution-item" data-style="minimalist" data-theme="beige-white">
+                     <div class="solution-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1505873242700-f289a29e1e0f?ixlib=rb-1.2.1&auto=format&fit=crop&w=700&q=75" alt="Minimalist Bright Interior" class="solution-image scroll-parallax-image" data-parallax-strength="0.06">
+                    </div>
+                    <div class="solution-item-content">
+                        <h3 class="solution-title">Subtle Minimalism</h3>
+                        <p class="solution-tags">Style: Minimalist | Theme: Beige & White</p>
+                        <a href="contact.html?subject=Inquiry: Subtle Minimalism" class="btn btn-small">Request Information</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Arte Casa</h3>
+                    <p>Designing dreams, crafting realities. Your journey to a beautiful home starts here.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="projects.html">Client Projects</a></li>
+                        <li><a href="solutions.html">Interior Solutions</a></li>
+                        <li><a href="furniture.html">Furniture</a></li>
+                        <li><a href="quality.html">Quality Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Design Avenue, Elegance City, EC 45678</p>
+                    <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+                    <p><i class="fas fa-envelope"></i> info@artecasa.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 Arte Casa. All Rights Reserved. Designed with Passion.</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // --- Hero Image Slideshow for Solutions Page ---
+    const solutionsHeroSlider = document.querySelector('#solutions-hero .solutions-hero-slider');
+    if (solutionsHeroSlider) {
+        const heroImages = solutionsHeroSlider.querySelectorAll('.hero-bg-image');
+        let currentHeroImageIndex = 0;
+        if (heroImages.length > 1) {
+            setInterval(() => {
+                if (document.visibilityState === 'visible') {
+                    heroImages[currentHeroImageIndex].classList.remove('active');
+                    currentHeroImageIndex = (currentHeroImageIndex + 1) % heroImages.length;
+                    heroImages[currentHeroImageIndex].classList.add('active');
+                }
+            }, 3000);
+        }
+    }
+
+    // --- Filter Logic ---
+    const styleFilter = document.getElementById('style-filter');
+    const themeFilter = document.getElementById('theme-filter');
+    const solutionItems = document.querySelectorAll('.solution-item');
+
+    function applyFilters() {
+        const selectedStyle = styleFilter.value;
+        const selectedTheme = themeFilter.value;
+
+        solutionItems.forEach(item => {
+            const itemStyle = item.dataset.style;
+            const itemTheme = item.dataset.theme;
+
+            const styleMatch = (selectedStyle === 'all' || itemStyle === selectedStyle);
+            const themeMatch = (selectedTheme === 'all' || itemTheme === selectedTheme);
+
+            if (styleMatch && themeMatch) {
+                item.style.display = 'flex'; 
+                item.classList.remove('filtered-out');
+                item.classList.add('filtered-in');
+
+            } else {
+                item.classList.add('filtered-out');
+                item.classList.remove('filtered-in');
+                setTimeout(() => {
+                    if(item.classList.contains('filtered-out')){
+                         item.style.display = 'none';
+                    }
+                }, 300); 
+            }
+        });
+    }
+
+    if (styleFilter && themeFilter && solutionItems.length > 0) {
+        styleFilter.addEventListener('change', applyFilters);
+        themeFilter.addEventListener('change', applyFilters);
+        applyFilters(); 
+    }
+    
+    // --- Parallax on Scroll ---
+    const parallaxImages = document.querySelectorAll('.scroll-parallax-image');
+    const windowHeight = window.innerHeight;
+    let rafId = null; 
+
+    function updateParallax() {
+        parallaxImages.forEach(img => {
+            const rect = img.getBoundingClientRect();
+            if (rect.top < windowHeight * 1.2 && rect.bottom > -windowHeight * 0.2) {
+                const scrollOffset = (rect.top + rect.height / 2) - (windowHeight / 2);
+                const strength = parseFloat(img.dataset.parallaxStrength) || 0.05;
+                const translateY = -scrollOffset * strength;
+                img.style.setProperty('--parallax-y', `${translateY.toFixed(2)}px`);
+            }
+        });
+        rafId = null; 
+    }
+
+    function handleImageParallaxScroll() {
+        if (!rafId) {
+            rafId = requestAnimationFrame(updateParallax);
+        }
+    }
+    
+    if (parallaxImages.length > 0) {
+        handleImageParallaxScroll();
+        window.addEventListener('scroll', handleImageParallaxScroll, { passive: true });
+    }
+
+    // --- Sticky Header ---
+    const header = document.querySelector('header');
+    window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 50) { 
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    }, { passive: true });
+
+    // --- Mobile Navigation ---
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('header nav');
+    if (navToggle && nav) {
+        navToggle.addEventListener('click', () => {
+            nav.classList.toggle('nav-visible');
+            navToggle.classList.toggle('open');
+        });
+    }
+
+    // --- Remove page-is-loading class ---
+    setTimeout(() => {
+        document.body.classList.remove('page-is-loading');
+    }, 100);
+});
+</script>
+</body>
+</html>

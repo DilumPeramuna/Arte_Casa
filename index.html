@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arte Casa - Premium Interior Design</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-is-loading">
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Arte Casa</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="projects.html">Client Projects</a></li>
+                    <li><a href="solutions.html">Interior Solutions</a></li>
+                    <li><a href="furniture.html">Furniture</a></li>
+                    <li><a href="quality.html">Quality Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-image-slider">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Elegant Living Room Design" class="hero-bg-image active">
+            <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" alt="Modern Kitchen Interior" class="hero-bg-image">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-main-title">Arte Casa</h1>
+            <p class="hero-subtitle-animated">Crafting Timeless Interiors, <br>One Exquisite Detail at a Time.</p>
+            <a href="#contact" class="btn hero-button-animated">Discover Your Dream Space</a>
+        </div>
+    </section>
+
+    <!-- Our Signature Products -->
+    <section id="signature-products" class="py-5">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll fade-in-up">Delivered Projects</h2>
+            <p class="section-subtitle animate-on-scroll fade-in-up">Experience the artistry and craftsmanship that define Arte Casa.</p>
+            <div class="product-grid animate-on-scroll fade-in-up">
+                <div class="product-item stagger-child">
+                    <img src="./images/Opulent Seating.jpg" alt="Luxury Living Room Sofa" width="600" height="320" loading="lazy" class="scroll-parallax-image" data-parallax-strength="0.08">
+                    <a href="https://your-gallery-link-1.com" class="view-project-btn" target="_blank">View Project</a>
+                    <div class="product-info">
+                        <h3>Opulent Seating</h3>
+                        <p>Bespoke sofas designed for ultimate comfort and style.</p>
+                    </div>
+                </div>
+                <div class="product-item stagger-child">
+                    <img src="images/Artisan Dining.jpg" alt="Elegant Dining Set" width="600" height="320" loading="lazy" class="scroll-parallax-image" data-parallax-strength="0.1">
+                    <a href="https://your-gallery-link-2.com" class="view-project-btn" target="_blank">View Project</a>
+                    <div class="product-info">
+                        <h3>Artisan Dining</h3>
+                        <p>Dining collections that make every meal an occasion.</p>
+                    </div>
+                </div>
+                <div class="product-item stagger-child">
+                    <img src="images/Illuminated Designs.jpg" alt="Statement Lighting Piece" width="600" height="320" loading="lazy" class="scroll-parallax-image" data-parallax-strength="0.07">
+                    <a href="https://your-gallery-link-3.com" class="view-project-btn" target="_blank">View Project</a>
+                    <div class="product-info">
+                        <h3>Illuminated Designs</h3>
+                        <p>Statement lighting to transform your ambiance.</p>
+                    </div>
+                </div>
+                 <div class="product-item stagger-child">
+                    <img src="images/Serene Sanctuaries home .jpg" alt="Bespoke Bedroom Furniture" width="600" height="320" loading="lazy" class="scroll-parallax-image" data-parallax-strength="0.09">
+                    <a href="https://your-gallery-link-4.com" class="view-project-btn" target="_blank">View Project</a>
+                    <div class="product-info">
+                        <h3>Serene Sanctuaries</h3>
+                        <p>Custom bedroom pieces for restful elegance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5 bg-off-white">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll fade-in-up">Client Experiences</h2>
+            <p class="section-subtitle animate-on-scroll fade-in-up">Hear from those who've transformed their spaces with us</p>
+            <div class="testimonial-gallery animate-on-scroll fade-in-up">
+                <div class="testimonial-card stagger-child">
+                    <div class="client-portrait">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80" alt="Sophia Rodriguez" width="300" height="300" loading="lazy">
+                        <div class="client-badge"><i class="fas fa-home"></i></div>
+                    </div>
+                    <div class="testimonial-content-new">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">"Arte Casa completely transformed our penthouse into a modern sanctuary. Their attention to detail and material selection was impeccable."</p>
+                        <div class="client-info"><h4>Sophia Rodriguez</h4><p class="client-title">CEO, TechVista Solutions</p><div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card stagger-child">
+                    <div class="client-portrait">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80" alt="James & Emily Chen" width="300" height="300" loading="lazy">
+                        <div class="client-badge"><i class="fas fa-heart"></i></div>
+                    </div>
+                    <div class="testimonial-content-new">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">"Working with Arte Casa on our beach house was an absolute pleasure. They captured our vision perfectly while adding luxurious touches we hadn't even considered."</p>
+                        <div class="client-info"><h4>James & Emily Chen</h4><p class="client-title">Malibu Residence</p><div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div>
+                    </div>
+                </div>
+                <div class="testimonial-card stagger-child">
+                    <div class="client-portrait">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80" alt="Michael Thornton" width="300" height="300" loading="lazy">
+                        <div class="client-badge"><i class="fas fa-building"></i></div>
+                    </div>
+                    <div class="testimonial-content-new">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="testimonial-text">"The Arte Casa team designed our corporate offices with such sophistication. Clients constantly compliment the space, and our employees love working here."</p>
+                        <div class="client-info"><h4>Michael Thornton</h4><p class="client-title">Founder, Thornton Capital</p><div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Requirements -->
+    <section id="vision-reality" class="py-5">
+        <div class="container">
+            <div class="vision-container">
+                <div class="vision-content animate-on-scroll fade-in-left">
+                    <h2 class="section-title align-left">Your Vision, Our Expertise</h2>
+                    <p class="vision-text">At Arte Casa, we believe every client's dream is unique. We dedicate ourselves to understanding your specific requirements, aesthetic preferences, and lifestyle needs. Our collaborative process ensures that your vision is not just met, but beautifully brought to life, creating spaces that are a true reflection of you.</p>
+                    <ul class="vision-list">
+                        <li class="stagger-child"><i class="fas fa-check-circle"></i> Personalized design consultations</li>
+                        <li class="stagger-child"><i class="fas fa-check-circle"></i> Tailored solutions for your lifestyle</li>
+                        <li class="stagger-child"><i class="fas fa-check-circle"></i> Collaborative design process</li>
+                        <li class="stagger-child"><i class="fas fa-check-circle"></i> Attention to every exquisite detail</li>
+                    </ul>
+                     <a href="solutions.html" class="btn vision-btn stagger-child">Explore Solutions</a>
+                </div>
+                <div class="vision-image animate-on-scroll fade-in-right">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Design Consultation" width="800" height="533" loading="lazy" class="scroll-parallax-image" data-parallax-strength="0.06">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fair Pricing -->
+    <section id="fair-pricing" class="py-5 bg-off-white">
+        <div class="container">
+            <div class="pricing-container">
+                <div class="pricing-image animate-on-scroll fade-in-left">
+                    <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Transparent Pricing" width="800" height="533" loading="lazy" class="scroll-parallax-image" data-parallax-strength="0.07">
+                </div>
+                <div class="pricing-content animate-on-scroll fade-in-right">
+                    <h2 class="section-title align-left">Transparent & Fair Value</h2>
+                    <p class="pricing-text">We are committed to providing exceptional design and quality craftsmanship at fair and transparent prices. Our detailed proposals ensure you understand every aspect of the investment, delivering unparalleled value without compromising on the luxury and elegance Arte Casa is known for.</p>
+                    <div class="pricing-features">
+                        <div class="feature-item stagger-child">
+                            <div class="feature-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                            <div class="feature-text-content">
+                                <h4>Detailed Proposals</h4>
+                                <p>Clear breakdown of all costs and services provided upfront.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item stagger-child">
+                            <div class="feature-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                             <div class="feature-text-content">
+                                <h4>No Hidden Fees</h4>
+                                <p>Our transparent pricing ensures you face no unexpected surprises.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item stagger-child">
+                            <div class="feature-icon"><i class="fas fa-medal"></i></div>
+                            <div class="feature-text-content">
+                                <h4>Premium Quality</h4>
+                                <p>We deliver exceptional value for luxury results and materials.</p>
+                            </div>
+                        </div>
+                    </div>
+                     <a href="quality.html" class="btn pricing-btn stagger-child">Our Quality Policy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get In Touch -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll fade-in-up">Get In Touch</h2>
+            <p class="section-subtitle animate-on-scroll fade-in-up">Ready to transform your space? Contact us today for a consultation.</p>
+            <form class="contact-form animate-on-scroll fade-in-up">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required class="stagger-child">
+                    <input type="email" placeholder="Your Email" required class="stagger-child">
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Subject" class="stagger-child">
+                </div>
+                <textarea placeholder="Your Message" rows="5" required class="stagger-child"></textarea>
+                <button type="submit" class="btn stagger-child">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="animate-on-scroll fade-in"> <!-- Footer fades in as a whole -->
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Arte Casa</h3>
+                    <p>Designing dreams, crafting realities. Your journey to a beautiful home starts here.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="projects.html">Client Projects</a></li>
+                        <li><a href="solutions.html">Interior Solutions</a></li>
+                        <li><a href="quality.html">Quality Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Design Avenue, Elegance City, EC 45678</p>
+                    <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+                    <p><i class="fas fa-envelope"></i> info@artecasa.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 Arte Casa. All Rights Reserved. Designed with Passion.</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // --- Hero Image Slideshow ---
+        const heroImages = document.querySelectorAll('.hero-bg-image');
+        let currentHeroImageIndex = 0;
+
+        if (heroImages.length > 1) {
+            setInterval(() => {
+                if (document.visibilityState === 'visible') { // Only run if tab is active
+                    heroImages[currentHeroImageIndex].classList.remove('active');
+                    currentHeroImageIndex = (currentHeroImageIndex + 1) % heroImages.length;
+                    heroImages[currentHeroImageIndex].classList.add('active');
+                }
+            }, 4000);
+        }
+
+        // --- Image Parallax on Scroll ---
+        const parallaxImages = document.querySelectorAll('.scroll-parallax-image');
+        const windowHeight = window.innerHeight;
+        let rafId = null; // For requestAnimationFrame
+        
+        function updateParallax() {
+            parallaxImages.forEach(img => {
+                const rect = img.getBoundingClientRect();
+                // Check if image is roughly in viewport (expanded range for early/late calculation)
+                if (rect.top < windowHeight * 1.2 && rect.bottom > -windowHeight * 0.2) { 
+                    const scrollOffset = (rect.top + rect.height / 2) - (windowHeight / 2);
+                    const strength = parseFloat(img.dataset.parallaxStrength) || 0.05;
+                    const translateY = -scrollOffset * strength;
+                    img.style.setProperty('--parallax-y', `${translateY.toFixed(2)}px`);
+                }
+            });
+            rafId = null; // Reset rafId after execution
+        }
+
+        function handleImageParallaxScroll() {
+            if (!rafId) { // Only schedule a new frame if one isn't already pending
+                rafId = requestAnimationFrame(updateParallax);
+            }
+        }
+        
+        if (parallaxImages.length > 0) {
+            // Initial call might be useful if elements are already in view on load.
+            // Consider calling if images are above the fold for immediate effect.
+            // For now, let scroll trigger it.
+             requestAnimationFrame(updateParallax); // Initial call for any visible parallax images
+            window.addEventListener('scroll', handleImageParallaxScroll, { passive: true });
+        }
+
+        // --- Sticky Header ---
+        const header = document.querySelector('header');
+        // let lastScrollTop = 0; // Not strictly needed for this sticky logic
+        window.addEventListener('scroll', function() {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            // lastScrollTop = scrollTop <= 0 ? 0 : scrollTop; 
+        }, { passive: true });
+
+        // --- Mobile Navigation ---
+        const navToggle = document.querySelector('.nav-toggle');
+        const nav = document.querySelector('header nav');
+        if (navToggle && nav) {
+            navToggle.addEventListener('click', () => {
+                nav.classList.toggle('nav-visible');
+                navToggle.classList.toggle('open');
+            });
+        }
+
+        // --- Scroll Animations ---
+        function initializeScrollAnimations() {
+            const animatedElements = document.querySelectorAll('.animate-on-scroll');
+
+            if (!animatedElements.length) return;
+
+            const observer = new IntersectionObserver((entries, observerInstance) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observerInstance.unobserve(entry.target); // Animate only once
+                    }
+                });
+            }, {
+                root: null, // observing intersections relative to the viewport
+                threshold: 0.1, // 10% of the element is visible
+                rootMargin: "0px 0px -50px 0px" // trigger animation a bit earlier
+            });
+
+            animatedElements.forEach(el => {
+                observer.observe(el);
+            });
+        }
+        initializeScrollAnimations();
+
+
+        // --- Remove page-is-loading class ---
+        // Delay slightly more to allow initial IntersectionObserver checks if any animated elements are in view
+        setTimeout(() => {
+            document.body.classList.remove('page-is-loading');
+        }, 150); 
+    });
+</script>
+</body>
+</html>
